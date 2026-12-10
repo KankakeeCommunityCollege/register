@@ -11,6 +11,10 @@
     "webpack-production": "npx webpack --watch --mode production",
     "webpack-dev": "npx webpack --watch --mode development",
     "browserslist": "npx browserslist@latest --update-db",
+    "webpack-production-build": "npx webpack --mode production",
+    "jekyll-production-build": "JEKYLL_ENV=production bundle exec jekyll build",
+    "preview": "run-p jekyll-production webpack-production",
+    "build": "run-p jekyll-production-build webpack-production-build",
     "pa11y": "bash pa11y.sh"
   },
   "babel": {
